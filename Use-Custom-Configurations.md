@@ -1,6 +1,6 @@
 ### Create a CustomConfig class
 This is where you specify the values that you would like global access to, along with any default values.
-Default values will often come from Environment variables that can be toggled from a Continuous Integration tool.
+
 ```Ruby
 require 'watir_model'
 
