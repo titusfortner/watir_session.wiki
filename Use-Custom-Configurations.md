@@ -6,7 +6,7 @@ require 'watir_model'
 
 class CustomConfig < WatirModel
 
-  key(:test_environment) { ENV['TEST_ENVIRONMENT'] }
+  key(:test_environment) { ENV['TEST_ENVIRONMENT'] || 'staging' }
   key(:foo) { 'bar' }
   key(:whatever)
 end
