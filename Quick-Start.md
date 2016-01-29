@@ -25,7 +25,8 @@ RSpec.configure do |config|
 end
 ```
 ### Access the browser from anywhere in your code
-You do not need to write startup code for your browser
+WatirSession initializes the browser for you, just refer to it wherever you need to.
+
 Example for `your_spec.rb`
 ```Ruby
 require 'spec_helper'
