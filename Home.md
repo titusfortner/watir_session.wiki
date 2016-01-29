@@ -4,5 +4,5 @@ The primary purpose of Watir Session is to easily manage the information you nee
 
 * [Quick Start](https://github.com/titusfortner/watir_session/wiki/Quick-Start)
 * [Custom Configurations](https://github.com/titusfortner/watir_session/wiki/Custom-Configurations)
-* Loading values from Config Files
+* [Loading values from Config Files](https://github.com/titusfortner/watir_session/wiki/Configuration-Files)
 * Using Hooks to add or overwrite test behaviors
