@@ -1,0 +1,7 @@
+## Purpose
+
+The primary purpose of Watir Session is to easily manage the information you need to use in all parts of your tests. This is a necessary pre-condition for making a more powerful and easy to use Page Object Framework. This framework is loosely based on the approach used by Watirmark, and is currently being used by Watir Drops.
+
+* 
+* Loading values from Config Files
+* Using Hooks to add or overwrite test behaviors
