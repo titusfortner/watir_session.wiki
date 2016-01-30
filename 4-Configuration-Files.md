@@ -2,5 +2,5 @@ The [CustomConfiguration class](https://github.com/titusfortner/watir_session/wi
 
 There are two great use cases for using the config folder to store data in yml files.
 
-1. [Secret Values](https://github.com/titusfortner/watir_session/wiki/Secret-Values)
-2. [Subset Values](https://github.com/titusfortner/watir_session/wiki/Subset-Values)
+1. [Secret Values](https://github.com/titusfortner/watir_session/wiki/4a-Secret-Values)
+2. [Subset Values](https://github.com/titusfortner/watir_session/wiki/4b-Subset-Values)
