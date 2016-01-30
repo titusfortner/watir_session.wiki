@@ -25,8 +25,7 @@ Example for `your_spec.rb`
 ```Ruby
 describe 'Your Feature' do
   it 'uses foo value' do
-    WatirSession.browser.goto('google.com')
-    expect(WatirSession.browser.url).to eql('https://google.com'))
+    expect(WatirSession.browser.is_a?(Watir::Browser)).to be == true
   end
 end
 ```
