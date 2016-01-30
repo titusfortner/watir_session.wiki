@@ -4,8 +4,8 @@ This initializes the default and defined configurations. It needs to be loaded b
 ```Ruby
 WatirSession.start
 ```
-### Use `#before_each` and `#after_each` in your test harness
-This is all you need to do in order to execute your tests per the set configurations.
+### Call the required hooks in your test harness
+Call `#before_each` and `#after_each` in their appropriate location in order to execute your tests
 
 Example for `spec_helper.rb`
 ```Ruby
