@@ -11,7 +11,7 @@ class CustomConfig < WatirModel
   key(:whatever)
 end
 ```
-### Access your configuration values
+### Access your custom configuration values
 From anywhere in your test code you can now access your information.
 Example for `your_spec.rb`
 ```Ruby
@@ -32,7 +32,7 @@ class HomePageObject < BaseProjectPage
   end
 end
 ```
-### Set new configuration values
+### Set new custom configuration values
 You can also update your values at any point in your tests
 
 Example for `home_page_object.rb`
