@@ -7,15 +7,13 @@ class RemoteSession
     require 'selenium/server'
 
   def before_suite 
-     Selenium::Server.new('selenium-server-standalone.jar',
-                          port: Selenium::WebDriver::PortProber.above(4444),
-                          timeout: 60)
+     Selenium::Server.new('selenium-server-standalone.jar')
      @server.start
    end
 
   def create_browser
     @browser = Watir::Browser.new(:remote, 
-                                  url: 'http://myserver:4444/wd/hub')
+                                  url: 'http://127.0.0.1:4444/wd/hub')
   end
 
   def after_suite
