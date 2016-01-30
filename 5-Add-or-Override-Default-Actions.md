@@ -22,4 +22,9 @@ class RemoteSession
 end
 ```
 
-You could also create a RemoteConfig class in which to store settings and use those variables inside RemoteSession rather than hard coding them.
+#### Important:
+Session classes must be registered in order to be activated:
+```Ruby
+WatirSession.start
+WatirSession.register_session(RemoteSession)
+```
