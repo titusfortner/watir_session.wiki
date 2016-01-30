@@ -7,7 +7,7 @@ class RemoteSession
     require 'selenium/server'
 
   def before_suite 
-     Selenium::Server.new('selenium-server-standalone.jar')
+     @server = Selenium::Server.new('selenium-server-standalone.jar')
      @server.start
    end
 
