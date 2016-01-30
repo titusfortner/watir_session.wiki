@@ -25,7 +25,8 @@ Example for `your_spec.rb`
 ```Ruby
 describe 'Your Feature' do
   it 'uses foo value' do
-    expect(WatirSession.browser.is_a?(Watir::Browser)).to be == true
+    @browser = WatirSession.browser
+    expect(@browser.is_a?(Watir::Browser)).to be == true
   end
 end
 ```
