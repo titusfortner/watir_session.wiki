@@ -1,6 +1,7 @@
 Here is the list of hooks that you can access from your custom Session class
 
 1. `#start`
+
 ** This executes at the same time as WatirSession#start
 
 2. `#before_suite`
