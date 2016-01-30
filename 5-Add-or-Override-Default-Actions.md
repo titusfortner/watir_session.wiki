@@ -1,7 +1,7 @@
 So you want to use a different browser or customize the default behaviors.
 You need to create one or more Session classes and [add hooks](https://github.com/titusfortner/watir_session/wiki/5a-Available-Hooks) for the desired method(s).
 
-For example, to create a remote session for 
+For example, to create a remote session, you can create Session. 
 ```Ruby
 class RemoteSession
     require 'selenium/server'
@@ -21,3 +21,5 @@ class RemoteSession
   end
 end
 ```
+
+You could also create a RemoteConfig class in which to store settings and use those variables inside RemoteSession rather than hard coding them.
