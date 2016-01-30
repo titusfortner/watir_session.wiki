@@ -1,5 +1,12 @@
+### Modify WatirConfig
+The simplest change that can be made is to set WatirSession#watir_config with non-default values:
+
+```Ruby
+WatirSession.watir_config = WatirConfig.new(browser: :firefox,
+                                            watir_timeout: 15)
+```
 ### Create a CustomConfig class
-This is where you specify the values that you would like global access to, along with any default values.
+If you want global access to additional values, you need to create a CustomConfig class.
 
 ```Ruby
 require 'watir_model'
