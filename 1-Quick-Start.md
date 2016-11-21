@@ -24,9 +24,10 @@ WatirSession initializes the browser for you, just refer to it wherever you need
 Example for `your_spec.rb`
 ```Ruby
 describe 'Your Feature' do
+  let(:browser) { WatirSession.browser }
+
   it 'uses foo value' do
-    @browser = WatirSession.browser
-    expect(@browser.is_a?(Watir::Browser)).to be == true
+    expect(browser).to be_a?(Watir::Browser)
   end
 end
 ```
